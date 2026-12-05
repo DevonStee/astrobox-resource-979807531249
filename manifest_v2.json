@@ -3,7 +3,7 @@
     "id": "979807531249",
     "restype": "watchface",
     "name": "航行窗边 WINDOW SEAT",
-    "description": "WINDOW SEAT_舷窗表盘_靠窗座位\n\n更新: 窗框换成黑色舱壁, 和手环的黑边融在一起, 窗户开到最大; 新加了四段实拍夜景, 现在一共七种景色\n\n动态表盘, 模拟与展现实时飞行的感觉. \n\n屏幕是飞机舷窗, \n窗外有七种景色, 从清晨、云海、晨昏线, 一直飞到实拍的夜航和星空; \n点一下窗户换景色; \n\n目前支持小米手环 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\nREDMI Watch 6 版这次还没更新, 暂时还是原来的四种景色\n由于 AstroBox 平台限制, 无法上传动态照片, 想看亮屏和 AOD 动画, 以及具体怎么使用的详细说明, 可以移步小红书 @叫我Brin就好",
+    "description": "靠窗的座位, 贴一扇飞机舷窗, 可以望望窗外的地面, 你好像真的在飞hh.\n\n## 本次更新\n- 实拍夜景更清楚了, 不再雾蒙蒙的, 滚动也更顺\n- REDMI Watch 6 也换上了七种景色\n\n## 窗外有什么\n- 七种景色: 清晨、云海、晨昏线, 一直飞到**实拍的夜航和星空**\n- **点一下窗户**换景色\n\n## 支持设备\n小米手环 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\n\nAstroBox 放不了动态照片, 亮屏和 AOD 动画、详细用法可以去小红书看 **@叫我Brin就好**",
     "preview": [
       "media/00-预览-七景-v3.webp",
       "media/03-预览-手环10七景-v3.png",
@@ -28,9 +28,9 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "0.0.5",
+      "version": "0.0.6",
       "file_name": "downloads/Window Seat Bokeh Clouds.face",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
         {
           "version": "0.0.1",
@@ -51,13 +51,17 @@
         {
           "version": "0.0.5",
           "content": "窗框换成黑色舱壁, 窗户更大; 新加四段实拍夜景, 点窗七种景色; 实拍景色滑动更顺"
+        },
+        {
+          "version": "0.0.6",
+          "content": "实拍夜景更清楚、不再发灰; 轨道和海岸的地平线弧线固定不动; 滚动更顺"
         }
       ]
     },
     "xmb10nfc": {
-      "version": "0.0.5",
+      "version": "0.0.6",
       "file_name": "downloads/Window Seat Bokeh Clouds.face",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
         {
           "version": "0.0.1",
@@ -78,13 +82,17 @@
         {
           "version": "0.0.5",
           "content": "窗框换成黑色舱壁, 窗户更大; 新加四段实拍夜景, 点窗七种景色; 实拍景色滑动更顺"
+        },
+        {
+          "version": "0.0.6",
+          "content": "实拍夜景更清楚、不再发灰; 轨道和海岸的地平线弧线固定不动; 滚动更顺"
         }
       ]
     },
     "xmb11": {
-      "version": "0.0.5",
+      "version": "0.0.6",
       "file_name": "downloads/Window Seat Bokeh Clouds.face",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
         {
           "version": "0.0.1",
@@ -105,13 +113,17 @@
         {
           "version": "0.0.5",
           "content": "窗框换成黑色舱壁, 窗户更大; 新加四段实拍夜景, 点窗七种景色; 实拍景色滑动更顺"
+        },
+        {
+          "version": "0.0.6",
+          "content": "实拍夜景更清楚、不再发灰; 轨道和海岸的地平线弧线固定不动; 滚动更顺"
         }
       ]
     },
     "xmb11nfc": {
-      "version": "0.0.5",
+      "version": "0.0.6",
       "file_name": "downloads/Window Seat Bokeh Clouds.face",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
         {
           "version": "0.0.1",
@@ -132,13 +144,17 @@
         {
           "version": "0.0.5",
           "content": "窗框换成黑色舱壁, 窗户更大; 新加四段实拍夜景, 点窗七种景色; 实拍景色滑动更顺"
+        },
+        {
+          "version": "0.0.6",
+          "content": "实拍夜景更清楚、不再发灰; 轨道和海岸的地平线弧线固定不动; 滚动更顺"
         }
       ]
     },
     "xmb9p": {
-      "version": "0.0.5",
+      "version": "0.0.6",
       "file_name": "downloads/Window Seat Pro.face",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
         {
           "version": "0.0.0",
@@ -163,13 +179,17 @@
         {
           "version": "0.0.5",
           "content": "窗框换成黑色舱壁, 窗角更圆; 新加四段实拍夜景, 点窗七种景色; 实拍景色滑动更顺"
+        },
+        {
+          "version": "0.0.6",
+          "content": "实拍夜景更清楚、不再发灰; 轨道和海岸的地平线弧线固定不动; 滚动更顺"
         }
       ]
     },
     "xmb10p": {
-      "version": "0.0.5",
+      "version": "0.0.6",
       "file_name": "downloads/Window Seat Pro.face",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
         {
           "version": "0.0.0",
@@ -194,13 +214,17 @@
         {
           "version": "0.0.5",
           "content": "窗框换成黑色舱壁, 窗角更圆; 新加四段实拍夜景, 点窗七种景色; 实拍景色滑动更顺"
+        },
+        {
+          "version": "0.0.6",
+          "content": "实拍夜景更清楚、不再发灰; 轨道和海岸的地平线弧线固定不动; 滚动更顺"
         }
       ]
     },
     "xmrw6": {
-      "version": "0.0.2",
+      "version": "0.0.3",
       "file_name": "downloads/Window Seat RW6.face",
-      "versionCode": 2,
+      "versionCode": 3,
       "updatelogs": [
         {
           "version": "0.0.0",
@@ -213,6 +237,10 @@
         {
           "version": "0.0.2",
           "content": "改成点一下窗户换景色, 不再按时间换景"
+        },
+        {
+          "version": "0.0.3",
+          "content": "窗框换成黑色舱壁, 窗户更大; 新加四段实拍夜景, 点窗七种景色"
         }
       ]
     }
