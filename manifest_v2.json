@@ -246,6 +246,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "WINDOW SEAT",
+        "description": "A window seat, right up against an airplane window, where you can look out at the ground below. It feels like you're really flying hh.\n\n## What's new\n- The real-photo night scenes are clearer now, no longer hazy, and scrolling is smoother\n- REDMI Watch 6 also gets the seven views\n\n## What's outside the window\n- Seven views: early morning, sea of clouds, the day-night terminator, all the way to **real-photo night flights and a starry sky**\n- **Tap the window** to change the view\n\n## Supported devices\nXiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\n\nAstroBox can't host Live Photos. For the screen-on and AOD animations and detailed usage, check Xiaohongshu (RedNote) **@叫我Brin就好**"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
